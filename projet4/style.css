@@ -1,0 +1,19 @@
+body{
+    font-family: sans-serif;
+    margin: 20px;
+}
+
+form, input{
+    margin-bottom: 10px;
+    display: block;
+}
+
+input{
+    padding: 5px;
+    width: 300px;
+}
+
+ul li{
+    margin: 10px 0;
+}
+

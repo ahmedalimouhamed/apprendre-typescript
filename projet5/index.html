@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <h1>Création de Facture</h1>
+
+    <form id="ligne-form">
+        <input type="text" name="produit" id="produit" placeholder="Produit" required>
+        <input type="number" name="quantite" id="quantite" placeholder="Quantité" required>
+        <input type="number" name="prix" id="prix" placeholder="Prix Unitaire" required>
+        <button type="submit">Ajouter</button>
+    </form>
+
+    <section id="print">
+        <table>
+            <thead>
+                <tr>
+                    <th>Produit</th>
+                    <th>Quantité</th>
+                    <th>Prix Unitaire</th>
+                    <th>Prix Total</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="facture-tbody">
+                
+            </tbody>
+        </table>
+
+        <h3>Total HT : <span id="total-ht">0</span> MAD</h3>
+        <h3>Total TVA (20%) : <span id="total-tva">0</span> MAD</h3>
+        <h3>Total TTC : <span id="total-ttc">0</span> MAD</h3>
+    </section>
+
+    <button id="btn-pdf">Generer PDF</button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

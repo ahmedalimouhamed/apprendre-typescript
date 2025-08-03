@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Gestion RH</h1>
+    <form id="form-emp">
+        <input type="text" name="nom" id="nom" placeholder="Nom" required>
+        <select name="rols" id="role">
+            <option value="DEVELOPPEUR">Dévelopeur</option>
+            <option value="MANAGER">Manager</option>
+            <option value="RH">RH</option>
+        </select>
+        <input type="number" name="salaire" id="salaire" placeholder="Salaire" required min="0">
+        <button type="submit">Ajouter</button>
+    </form>
+
+    <hr>
+
+    <input type="text" name="search" id="search" placeholder="Rechercher un employé...">
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nom</th>
+                <th>Rôle</th>
+                <th>Salaire</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="employee-list">
+            
+        </tbody>
+    </table>
+
+    <script src="app.js"></script>
+</body>
+</html>

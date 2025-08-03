@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <h1>Gestion de Stock</h1>
+
+    <form id="product-form">
+        <input type="text" name="" id="name" placeholder="Nom du produit" required>
+        <input type="text" name="" id="category" placeholder="Catégorie" required>
+        <input type="number" name="" id="quantity" placeholder="Quantité" required min = "0">
+        <button type="submit">Ajouter Produit</button>
+    </form>
+
+    <input type="text" name="" id="search" placeholder="Rechercher un produit...">
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nom</th>
+                <th>Catégorie</th>
+                <th>Quantité</th>
+                <th>Statut</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody id="product-list">
+            
+        </tbody>
+    </table>
+
+    <script src="app.js"></script>
+</body>
+</html>
